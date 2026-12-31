@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Seat Watch Bridge",
+  "version": "2.0",
+  "description": "Reads the seat map in your own BookMyShow tab and reports it to Seat Watch on this PC.",
+  "permissions": ["activeTab", "scripting", "alarms", "storage"],
+  "host_permissions": ["http://127.0.0.1:7990/*", "https://in.bookmyshow.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://in.bookmyshow.com/*seat-layout*"],
+    "js": ["reader.js", "content.js"],
+    "run_at": "document_idle"
+  }],
+  "action": { "default_title": "Seat Watch", "default_popup": "popup.html" }
+}

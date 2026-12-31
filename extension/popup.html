@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="popup.css">
+<header><span class="logo">🎟</span><div><h1>Seat Watch</h1><small>Bridge</small></div></header>
+<ul id="st"><li>Checking…</li></ul>
+
+<section id="reader" hidden>
+  <h2>Seat reader</h2>
+  <div id="rd">Reading this page…</div>
+  <div class="row">
+    <button id="teachFree" class="b">Teach: free seat</button>
+    <button id="teachTaken" class="b">Teach: sold seat</button>
+  </div>
+  <p class="tip">Only needed if the reader can't tell free from sold. Click the button, then click one seat of that kind on the page.</p>
+  <div class="row"><button id="recheck" class="b ghost">Re-check</button><button id="reset" class="b ghost">Forget teaching</button></div>
+</section>
+
+<details><summary>Advanced</summary>
+  <button id="go" class="b ghost">Capture seat map (debug)</button>
+  <p id="msg">Saves the page HTML to Seat Watch so a reader can be built from it if auto-detect fails.</p>
+</details>
+<script src="popup.js"></script>
